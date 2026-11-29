@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+artifacts/**/*.npz
+artifacts/**/*.pkl
+artifacts/**/*.json
+!artifacts/MANIFEST.sha256
+data/
+.pixi/

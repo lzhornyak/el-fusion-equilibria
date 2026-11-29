@@ -1,0 +1,32 @@
+[workspace]
+name = "elmeq"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = { version = "==3.12.13", build = "hd63d673_0_cpython" }
+numpy = { version = "==2.4.6", build = "py312h33ff503_0" }
+scipy = { version = "==1.18.0", build = "py312h54fa4ab_0" }
+libopenblas = { version = "==0.3.33", build = "pthreads_h94d23a6_0" }
+libblas = { version = "==3.11.0", build = "8_h4a7cf45_openblas" }
+scikit-learn = { version = "==1.9.0", build = "np2py312h3226591_0" }
+matplotlib = { version = "==3.10.9", build = "py312h7900ff3_0" }
+threadpoolctl = { version = "==3.6.0", build = "pyhecae5ae_0" }
+libgfortran5 = { version = "==15.2.0", build = "h68bc16d_19" }
+libgcc = { version = "==15.2.0", build = "he0feb66_19" }
+libstdcxx = { version = "==15.2.0", build = "h934c35e_19" }
+
+[activation]
+scripts = ["activate.sh"]
+
+[pypi-dependencies]
+jax = { version = "==0.8.3", extras = ["cpu"] }
+jaxlib = "==0.8.3"
+ml_dtypes = "==0.5.4"
+opt_einsum = "==3.4.0"
+pandas = "==3.0.5"
+pyarrow = "==25.0.0"
+scikit-image = "==0.25.2"
+optax = "==0.2.8"
+pytest = "==9.0.3"
+elmeq = { path = ".", editable = true }
